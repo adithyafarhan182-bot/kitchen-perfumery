@@ -1,8 +1,8 @@
 # Kitchen Perfumery: Inspired-by La Vie Est Belle
 
 [![make.fun · u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
-[![make.fun rank](https://make.fun/badge/rank/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/adithyafarhan182-bot/kitchen-perfumery.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/leaderboard)
-[![make.fun reward](https://make.fun/badge/reward/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/adithyafarhan182-bot/kitchen-perfumery.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
+[![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/adithyafarhan182-bot/kitchen-perfumery/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
+[![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/adithyafarhan182-bot/kitchen-perfumery/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
 
 A deterministic, network-free program that writes one short, beginner-mixable
 DIY perfume recipe inspired by La Vie Est Belle's public notes to
